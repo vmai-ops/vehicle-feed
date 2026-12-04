@@ -1,6 +1,8 @@
-2026-12-03T11:02:45.167345+00:00
-vehicles_in_feed: 15
+2026-12-04T17:46:53.259453+00:00
+vehicles_in_feed: 14
 skipped: https://villagemotorsautos.com/vdp/24440906/Used-2006-BMW-3Series-325i-Sedan-for-sale-in-South-Lebanon-OH-45065 (no photos on the listing)
 skipped: https://villagemotorsautos.com/vdp/24551512/Used-2014-Chevrolet-Cruze-LTZ-Auto-for-sale-in-South-Lebanon-OH-45065 (no Retail Price listed (Get ePrice vehicle))
+skipped: https://villagemotorsautos.com/vdp/24555683/Used-2010-Honda-Civic-EX-Sedan-5Speed-AT-for-sale-in-South-Lebanon-OH-45065 (no Retail Price listed (Get ePrice vehicle))
 skipped: https://villagemotorsautos.com/vdp/24534386/Used-2009-Nissan-Titan-XE-King-Cab-4WD-SWB-for-sale-in-South-Lebanon-OH-45065 (no Retail Price listed (Get ePrice vehicle))
+skipped: https://villagemotorsautos.com/vdp/24554518/Used-2001-Subaru-Forester-S-for-sale-in-South-Lebanon-OH-45065 (no Retail Price listed (Get ePrice vehicle))
 skipped: https://villagemotorsautos.com/vdp/24544545/Used-2004-Toyota-Celica-GT-for-sale-in-South-Lebanon-OH-45065 (no Retail Price listed (Get ePrice vehicle))
