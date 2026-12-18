@@ -1,3 +1,4 @@
-2026-12-17T15:40:05.418849+00:00
-vehicles_in_feed: 15
+2026-12-18T15:39:12.610306+00:00
+vehicles_in_feed: 12
+skipped: https://villagemotorsautos.com/vdp/24599578/Used-2007-Chevrolet-HHR-LT2-for-sale-in-South-Lebanon-OH-45065 (no Retail Price listed (Get ePrice vehicle))
 skipped: https://villagemotorsautos.com/vdp/24577165/Used-2006-Ford-Five-Hundred-Limited-AWD-for-sale-in-South-Lebanon-OH-45065 (no Retail Price listed (Get ePrice vehicle))
