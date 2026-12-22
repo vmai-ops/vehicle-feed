@@ -1,4 +1,4 @@
-2026-12-21T18:42:28.093904+00:00
+2026-12-22T16:31:48.535440+00:00
 vehicles_in_feed: 15
 skipped: https://villagemotorsautos.com/vdp/24603774/Used-2012-Ford-Fiesta-SE-Hatchback-for-sale-in-South-Lebanon-OH-45065 (no Retail Price listed (Get ePrice vehicle))
 skipped: https://villagemotorsautos.com/vdp/24608931/Used-2007-Honda-Odyssey-EXL-w-DVD-for-sale-in-South-Lebanon-OH-45065 (no Retail Price listed (Get ePrice vehicle))
