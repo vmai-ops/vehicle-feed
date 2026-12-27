@@ -1,4 +1,4 @@
-2026-12-26T15:34:33.876042+00:00
+2026-12-27T15:56:15.457082+00:00
 vehicles_in_feed: 22
 skipped: https://villagemotorsautos.com/vdp/24616138/Used-2014-Chevrolet-Impala-2LZ-for-sale-in-South-Lebanon-OH-45065 (no Retail Price listed (Get ePrice vehicle))
 skipped: https://villagemotorsautos.com/vdp/24616954/Used-2011-Ford-F150-XL-SuperCrew-65ft-Bed-4WD-for-sale-in-South-Lebanon-OH-45065 (no Retail Price listed (Get ePrice vehicle))
